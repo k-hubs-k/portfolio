@@ -164,6 +164,17 @@ export const en = {
           "Designed and implemented core appointment scheduling workflows for healthcare professionals.",
           "Optimized critical React component rendering and frontend application performance."
         ]
+      },
+      {
+        role: "Full-Stack PHP/Symfony Developer",
+        company: "Presidency of the Republic of Madagascar",
+        period: "2024 - 2025",
+        dot: "bg-green",
+        points: [
+          "Contributed to the architecture and design of an internal multi-module web application (ERP).",
+          "Conducted on-site field visits to gather detailed operational requirements.",
+          "Handled design, implementation, and post-deployment follow-up."
+        ]
       }
     ],
   },
@@ -356,6 +367,17 @@ export const fr: Dict = {
           "Participation active au développement d'une solution logicielle e-santé au sein de la startup MEDDoC.",
           "Conception et intégration du module de prise de rendez-vous en ligne pour les professionnels de santé.",
           "Optimisation des performances et de la réactivité des composants React clés de l'application."
+        ]
+      },
+      {
+        role: "Développeur Full-Stack PHP/Symfony",
+        company: "Présidence de la République de Madagascar",
+        period: "2024 - 2025",
+        dot: "bg-green",
+        points: [
+          "Participation à la conception de l'application web interne multi-module (ERP).",
+          "Descente sur terrain pour voir en detail ce qu'il faut.",
+          "Conception, implementation et suivi."
         ]
       }
     ],
